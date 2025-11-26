@@ -44,15 +44,29 @@ const SkillModal: React.FC<SkillModalProps> = ({ tech, isOpen, onClose }) => {
   };
 
   const modalVariants = {
-    hidden: { y: "-100vh", opacity: 0, scale: 0.8 },
-    visible: {
-      y: "0",
-      opacity: 1,
-      scale: 1,
-      transition: { type: "spring", stiffness: 100, damping: 20, delay: 0.1 },
+  hidden: {
+    y: 20,
+    opacity: 0,
+    scale: 0.95,
+    transition: {
+      type: "spring",
+      stiffness: 120,
+      damping: 20,
+      delay: 0.1,
     },
-    exit: { y: "100vh", opacity: 0 },
-  };
+  },
+  visible: {
+    y: 0,
+    opacity: 1,
+    scale: 1,
+    transition: {
+      type: "spring",
+      stiffness: 120,
+      damping: 20,
+    },
+  },
+};
+
 
   return (
     <AnimatePresence>
