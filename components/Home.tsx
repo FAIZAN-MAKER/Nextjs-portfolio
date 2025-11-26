@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, Variants } from "framer-motion";
 import { useState } from "react";
 import { useInView } from "react-intersection-observer";
 import { Code2, Database, Layers, Terminal, Mail, MapPin, Github, ExternalLink, Heart, X } from "lucide-react";
@@ -45,15 +45,9 @@ const SkillModal: React.FC<SkillModalProps> = ({ tech, isOpen, onClose }) => {
 
   const modalVariants = {
   hidden: {
-    y: 20,
+    y: 40,
     opacity: 0,
     scale: 0.95,
-    transition: {
-      type: "spring",
-      stiffness: 120,
-      damping: 20,
-      delay: 0.1,
-    },
   },
   visible: {
     y: 0,
@@ -62,10 +56,15 @@ const SkillModal: React.FC<SkillModalProps> = ({ tech, isOpen, onClose }) => {
     transition: {
       type: "spring",
       stiffness: 120,
-      damping: 20,
+      damping: 12,
+      delay: 0.1,
     },
   },
-};
+  exit: {
+    y: 20,
+    opacity: 0,
+  },
+} satisfies Variants;
 
 
   return (
