@@ -406,7 +406,7 @@ export default function HomePage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.6 }}
               >
-                With over 2 years of experience, I've had the privilege of working on diverse projects ranging from startup MVPs to enterprise-level applications. I believe in writing clean, efficient code that stands the test of time.
+                With over 1 years of experience, I've had the privilege of working on diverse projects ranging from startup MVPs to enterprise-level applications. I believe in writing clean, efficient code that stands the test of time.
               </motion.p>
 
               <motion.p
@@ -429,7 +429,7 @@ export default function HomePage() {
                 <div className="text-center mb-6">
                   <div className="w-32 h-32 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full mx-auto mb-4 flex items-center justify-center">
                     <Image
-                      src="/images/profile.jpg"
+                      src="/images/image.png"
                       alt="Muhammad Faizan"
                       width={128}
                       height={128}
